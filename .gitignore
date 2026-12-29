@@ -23,3 +23,11 @@ go.work.sum
 
 # env file
 .env
+
+# Local build artifacts
+/bin/
+/FindUncommonShares
+
+# Build notes and template working aids
+/.private/
+/.claude/
